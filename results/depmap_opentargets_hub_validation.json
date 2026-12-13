@@ -1,0 +1,82 @@
+{
+  "TFAP2A": {
+    "ensembl_id": "ENSG00000137203",
+    "is_pan_essential": false,
+    "n_lung_cell_lines": 136,
+    "depmap_lung_median_chronos": 0.0391,
+    "depmap_lung_mean_chronos": 0.0188,
+    "depmap_pct_dependent_lt_neg05": 2.2,
+    "opentargets_lung_score": 0.1244,
+    "opentargets_top_lung_disease": "non-small cell lung carcinoma"
+  },
+  "CHEK1": {
+    "ensembl_id": "ENSG00000149554",
+    "is_pan_essential": true,
+    "n_lung_cell_lines": 136,
+    "depmap_lung_median_chronos": -1.7278,
+    "depmap_lung_mean_chronos": -1.7983,
+    "depmap_pct_dependent_lt_neg05": 100.0,
+    "opentargets_lung_score": 0.1372,
+    "opentargets_top_lung_disease": "non-small cell lung carcinoma"
+  },
+  "KIF23": {
+    "ensembl_id": "ENSG00000137807",
+    "is_pan_essential": true,
+    "n_lung_cell_lines": 136,
+    "depmap_lung_median_chronos": -1.9913,
+    "depmap_lung_mean_chronos": -2.0114,
+    "depmap_pct_dependent_lt_neg05": 100.0,
+    "opentargets_lung_score": 0.0953,
+    "opentargets_top_lung_disease": "non-small cell lung carcinoma"
+  },
+  "SALL4": {
+    "ensembl_id": "ENSG00000101115",
+    "is_pan_essential": false,
+    "n_lung_cell_lines": 136,
+    "depmap_lung_median_chronos": -0.0809,
+    "depmap_lung_mean_chronos": -0.0854,
+    "depmap_pct_dependent_lt_neg05": 0.0,
+    "opentargets_lung_score": 0.3068,
+    "opentargets_top_lung_disease": "non-small cell lung carcinoma"
+  },
+  "IGF2BP3": {
+    "ensembl_id": "ENSG00000136231",
+    "is_pan_essential": false,
+    "n_lung_cell_lines": 136,
+    "depmap_lung_median_chronos": -0.1614,
+    "depmap_lung_mean_chronos": -0.1657,
+    "depmap_pct_dependent_lt_neg05": 2.9,
+    "opentargets_lung_score": 0.1125,
+    "opentargets_top_lung_disease": "lung adenocarcinoma"
+  },
+  "CCNE1": {
+    "ensembl_id": "ENSG00000105173",
+    "is_pan_essential": false,
+    "n_lung_cell_lines": 136,
+    "depmap_lung_median_chronos": -0.1843,
+    "depmap_lung_mean_chronos": -0.2203,
+    "depmap_pct_dependent_lt_neg05": 8.8,
+    "opentargets_lung_score": 0.3039,
+    "opentargets_top_lung_disease": "lung adenocarcinoma"
+  },
+  "TTLL4": {
+    "ensembl_id": "ENSG00000135912",
+    "is_pan_essential": false,
+    "n_lung_cell_lines": 136,
+    "depmap_lung_median_chronos": 0.0162,
+    "depmap_lung_mean_chronos": 0.0341,
+    "depmap_pct_dependent_lt_neg05": 0.0,
+    "opentargets_lung_score": 0.0,
+    "opentargets_top_lung_disease": ""
+  },
+  "USP42": {
+    "ensembl_id": "ENSG00000106346",
+    "is_pan_essential": false,
+    "n_lung_cell_lines": 136,
+    "depmap_lung_median_chronos": 0.0481,
+    "depmap_lung_mean_chronos": 0.0535,
+    "depmap_pct_dependent_lt_neg05": 0.0,
+    "opentargets_lung_score": 0.0,
+    "opentargets_top_lung_disease": ""
+  }
+}

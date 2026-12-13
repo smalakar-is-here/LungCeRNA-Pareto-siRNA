@@ -1,0 +1,70 @@
+{
+  "n_nodes": 3069,
+  "n_pos_edges": 6848,
+  "n_hyperedges_pos": 3000,
+  "n_hyperedges_neg": 3000,
+  "pairwise_5fold_cv": {
+    "LogisticRegression": {
+      "auroc_mean": 0.6564,
+      "auroc_std": 0.005,
+      "aupr_mean": 0.7798,
+      "aupr_std": 0.0063
+    },
+    "RandomForest": {
+      "auroc_mean": 0.7191,
+      "auroc_std": 0.007,
+      "aupr_mean": 0.7193,
+      "aupr_std": 0.0092
+    },
+    "XGBoost": {
+      "auroc_mean": 0.6997,
+      "auroc_std": 0.0156,
+      "aupr_mean": 0.7883,
+      "aupr_std": 0.0085
+    },
+    "LightGBM": {
+      "auroc_mean": 0.7521,
+      "auroc_std": 0.0484,
+      "aupr_mean": 0.8045,
+      "aupr_std": 0.0275
+    },
+    "LightGBM+MLP Ensemble": {
+      "auroc_mean": 0.6534,
+      "auroc_std": 0.0095,
+      "aupr_mean": 0.7748,
+      "aupr_std": 0.0076
+    }
+  },
+  "hyperedge_3way_5fold_cv": {
+    "LogisticRegression": {
+      "auroc_mean": 0.6904,
+      "auroc_std": 0.0061,
+      "aupr_mean": 0.736,
+      "aupr_std": 0.0063
+    },
+    "RandomForest": {
+      "auroc_mean": 0.8555,
+      "auroc_std": 0.0187,
+      "aupr_mean": 0.8687,
+      "aupr_std": 0.0179
+    },
+    "XGBoost": {
+      "auroc_mean": 0.8484,
+      "auroc_std": 0.018,
+      "aupr_mean": 0.8543,
+      "aupr_std": 0.0196
+    },
+    "LightGBM": {
+      "auroc_mean": 0.878,
+      "auroc_std": 0.0139,
+      "aupr_mean": 0.8789,
+      "aupr_std": 0.0172
+    },
+    "LightGBM+MLP Ensemble": {
+      "auroc_mean": 0.8639,
+      "auroc_std": 0.0139,
+      "aupr_mean": 0.8681,
+      "aupr_std": 0.0168
+    }
+  }
+}

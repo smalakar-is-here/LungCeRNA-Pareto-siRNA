@@ -1,0 +1,332 @@
+{
+  "h2_ablation": [
+    {
+      "subtype": "LUAD",
+      "method": "Topological Hubs Only",
+      "tcga_5fold_cindex": 0.5549,
+      "gtex_median_normal_tpm": 9.42,
+      "tcga_mean_lfc": -0.049,
+      "geo19188_mean_lfc": -0.167,
+      "GSE31210_cindex": 0.6118,
+      "GSE31210_logrank_p": 0.03506,
+      "GSE30219-LUAD_cindex": 0.6457,
+      "GSE30219-LUAD_logrank_p": 0.0954,
+      "ext_mean_cindex": 0.6287
+    },
+    {
+      "subtype": "LUAD",
+      "method": "Differential Expression Only",
+      "tcga_5fold_cindex": 0.6298,
+      "gtex_median_normal_tpm": 1.78,
+      "tcga_mean_lfc": 1.389,
+      "geo19188_mean_lfc": 1.168,
+      "GSE31210_cindex": 0.6674,
+      "GSE31210_logrank_p": 0.00182,
+      "GSE30219-LUAD_cindex": 0.701,
+      "GSE30219-LUAD_logrank_p": 0.00076,
+      "ext_mean_cindex": 0.6842
+    },
+    {
+      "subtype": "LUAD",
+      "method": "Single-Obj Survival Cox Only",
+      "tcga_5fold_cindex": 0.6261,
+      "gtex_median_normal_tpm": 3.53,
+      "tcga_mean_lfc": 0.733,
+      "geo19188_mean_lfc": 0.898,
+      "GSE31210_cindex": 0.6669,
+      "GSE31210_logrank_p": 0.00124,
+      "GSE30219-LUAD_cindex": 0.7211,
+      "GSE30219-LUAD_logrank_p": 5e-05,
+      "ext_mean_cindex": 0.694
+    },
+    {
+      "subtype": "LUAD",
+      "method": "Proposed Pareto Multi-Obj (Eq. 3)",
+      "tcga_5fold_cindex": 0.6318,
+      "gtex_median_normal_tpm": 1.78,
+      "tcga_mean_lfc": 1.059,
+      "geo19188_mean_lfc": 1.007,
+      "GSE31210_cindex": 0.6486,
+      "GSE31210_logrank_p": 0.03245,
+      "GSE30219-LUAD_cindex": 0.7233,
+      "GSE30219-LUAD_logrank_p": 0.00015,
+      "ext_mean_cindex": 0.686
+    },
+    {
+      "subtype": "LUSC",
+      "method": "Topological Hubs Only",
+      "tcga_5fold_cindex": 0.4714,
+      "gtex_median_normal_tpm": 13.05,
+      "tcga_mean_lfc": 0.249,
+      "geo19188_mean_lfc": -0.044,
+      "GSE30219-LUSC_cindex": 0.5842,
+      "GSE30219-LUSC_logrank_p": 0.34702,
+      "GSE19188-LUSC_cindex": 0.5768,
+      "GSE19188-LUSC_logrank_p": 0.04874,
+      "ext_mean_cindex": 0.5805
+    },
+    {
+      "subtype": "LUSC",
+      "method": "Differential Expression Only",
+      "tcga_5fold_cindex": 0.5158,
+      "gtex_median_normal_tpm": 1.65,
+      "tcga_mean_lfc": 2.422,
+      "geo19188_mean_lfc": 2.08,
+      "GSE30219-LUSC_cindex": 0.5743,
+      "GSE30219-LUSC_logrank_p": 0.27178,
+      "GSE19188-LUSC_cindex": 0.4191,
+      "GSE19188-LUSC_logrank_p": 0.78971,
+      "ext_mean_cindex": 0.4967
+    },
+    {
+      "subtype": "LUSC",
+      "method": "Single-Obj Survival Cox Only",
+      "tcga_5fold_cindex": 0.4912,
+      "gtex_median_normal_tpm": 21.9,
+      "tcga_mean_lfc": -0.948,
+      "geo19188_mean_lfc": -1.073,
+      "GSE30219-LUSC_cindex": 0.5869,
+      "GSE30219-LUSC_logrank_p": 0.21428,
+      "GSE19188-LUSC_cindex": 0.4523,
+      "GSE19188-LUSC_logrank_p": 0.81134,
+      "ext_mean_cindex": 0.5196
+    },
+    {
+      "subtype": "LUSC",
+      "method": "Proposed Pareto Multi-Obj (Eq. 3)",
+      "tcga_5fold_cindex": 0.435,
+      "gtex_median_normal_tpm": 7.87,
+      "tcga_mean_lfc": 1.099,
+      "geo19188_mean_lfc": 0.802,
+      "GSE30219-LUSC_cindex": 0.5345,
+      "GSE30219-LUSC_logrank_p": 0.98364,
+      "GSE19188-LUSC_cindex": 0.5145,
+      "GSE19188-LUSC_logrank_p": 0.52644,
+      "ext_mean_cindex": 0.5245
+    }
+  ],
+  "top10_luad_hubs": [
+    {
+      "gene": "TFAP2A",
+      "top_cerna_axis": "AC004943.2 / hsa-miR-15a-5p / TFAP2A",
+      "H_pareto": 0.623,
+      "topo_cerna": 0.748,
+      "lnc_partners": 15,
+      "tcga_lfc": 1.737,
+      "tcga_hr": 1.294,
+      "tcga_cox_p": 6e-05,
+      "gtex_lung_tpm": 0.25
+    },
+    {
+      "gene": "CHEK1",
+      "top_cerna_axis": "AC004943.2 / hsa-miR-15a-5p / CHEK1",
+      "H_pareto": 0.6035,
+      "topo_cerna": 0.501,
+      "lnc_partners": 10,
+      "tcga_lfc": 1.742,
+      "tcga_hr": 1.339,
+      "tcga_cox_p": 3e-05,
+      "gtex_lung_tpm": 1.78
+    },
+    {
+      "gene": "KIF23",
+      "top_cerna_axis": "AC004943.2 / hsa-miR-15a-5p / KIF23",
+      "H_pareto": 0.5598,
+      "topo_cerna": 0.629,
+      "lnc_partners": 16,
+      "tcga_lfc": 1.662,
+      "tcga_hr": 1.31,
+      "tcga_cox_p": 8e-05,
+      "gtex_lung_tpm": 2.7
+    },
+    {
+      "gene": "SALL4",
+      "top_cerna_axis": "KCNQ1OT1 / hsa-miR-15a-5p / SALL4",
+      "H_pareto": 0.5432,
+      "topo_cerna": 4.676,
+      "lnc_partners": 62,
+      "tcga_lfc": 1.277,
+      "tcga_hr": 1.035,
+      "tcga_cox_p": 0.63403,
+      "gtex_lung_tpm": 0.22
+    },
+    {
+      "gene": "IGF2BP3",
+      "top_cerna_axis": "CYTOR / hsa-let-7d-5p / IGF2BP3",
+      "H_pareto": 0.5397,
+      "topo_cerna": 0.79,
+      "lnc_partners": 12,
+      "tcga_lfc": 1.39,
+      "tcga_hr": 1.276,
+      "tcga_cox_p": 0.00043,
+      "gtex_lung_tpm": 0.31
+    },
+    {
+      "gene": "E2F7",
+      "top_cerna_axis": "AC124798.1 / hsa-miR-148b-3p / E2F7",
+      "H_pareto": 0.4999,
+      "topo_cerna": 0.644,
+      "lnc_partners": 11,
+      "tcga_lfc": 1.016,
+      "tcga_hr": 1.364,
+      "tcga_cox_p": 0.0,
+      "gtex_lung_tpm": 0.44
+    },
+    {
+      "gene": "DNA2",
+      "top_cerna_axis": "AC074117.1 / hsa-let-7d-5p / DNA2",
+      "H_pareto": 0.4603,
+      "topo_cerna": 1.945,
+      "lnc_partners": 21,
+      "tcga_lfc": 1.414,
+      "tcga_hr": 1.142,
+      "tcga_cox_p": 0.04511,
+      "gtex_lung_tpm": 3.86
+    },
+    {
+      "gene": "CDK5R1",
+      "top_cerna_axis": "H19 / hsa-miR-148b-3p / CDK5R1",
+      "H_pareto": 0.4442,
+      "topo_cerna": 0.875,
+      "lnc_partners": 25,
+      "tcga_lfc": 0.962,
+      "tcga_hr": 1.292,
+      "tcga_cox_p": 0.00034,
+      "gtex_lung_tpm": 1.65
+    },
+    {
+      "gene": "HMGA2",
+      "top_cerna_axis": "CYP4F26P / hsa-let-7d-5p / HMGA2",
+      "H_pareto": 0.4321,
+      "topo_cerna": 0.54,
+      "lnc_partners": 11,
+      "tcga_lfc": 0.97,
+      "tcga_hr": 1.262,
+      "tcga_cox_p": 0.00046,
+      "gtex_lung_tpm": 0.03
+    },
+    {
+      "gene": "MAP3K9",
+      "top_cerna_axis": "AL049840.5 / hsa-miR-148b-3p / MAP3K9",
+      "H_pareto": 0.4126,
+      "topo_cerna": 3.043,
+      "lnc_partners": 41,
+      "tcga_lfc": 0.379,
+      "tcga_hr": 1.095,
+      "tcga_cox_p": 0.21358,
+      "gtex_lung_tpm": 3.02
+    }
+  ],
+  "top10_lusc_hubs": [
+    {
+      "gene": "SALL4",
+      "top_cerna_axis": "MEG3 / hsa-let-7g-5p / SALL4",
+      "H_pareto": 0.7444,
+      "topo_cerna": 4.562,
+      "lnc_partners": 63,
+      "tcga_lfc": 1.577,
+      "tcga_hr": 1.038,
+      "tcga_cox_p": 0.59757,
+      "gtex_lung_tpm": 0.22
+    },
+    {
+      "gene": "TFAP2A",
+      "top_cerna_axis": "MRPL20-AS1 / hsa-miR-15a-5p / TFAP2A",
+      "H_pareto": 0.7381,
+      "topo_cerna": 1.282,
+      "lnc_partners": 32,
+      "tcga_lfc": 3.438,
+      "tcga_hr": 1.03,
+      "tcga_cox_p": 0.66786,
+      "gtex_lung_tpm": 0.25
+    },
+    {
+      "gene": "CCNE1",
+      "top_cerna_axis": "MRPL20-AS1 / hsa-miR-15a-5p / CCNE1",
+      "H_pareto": 0.6315,
+      "topo_cerna": 0.589,
+      "lnc_partners": 26,
+      "tcga_lfc": 2.961,
+      "tcga_hr": 1.035,
+      "tcga_cox_p": 0.63292,
+      "gtex_lung_tpm": 1.91
+    },
+    {
+      "gene": "TTLL4",
+      "top_cerna_axis": "AC074117.1 / hsa-let-7g-5p / TTLL4",
+      "H_pareto": 0.422,
+      "topo_cerna": 1.557,
+      "lnc_partners": 24,
+      "tcga_lfc": 0.68,
+      "tcga_hr": 1.068,
+      "tcga_cox_p": 0.33513,
+      "gtex_lung_tpm": 16.09
+    },
+    {
+      "gene": "USP42",
+      "top_cerna_axis": "LINC02035 / hsa-miR-15a-5p / USP42",
+      "H_pareto": 0.4209,
+      "topo_cerna": 3.447,
+      "lnc_partners": 72,
+      "tcga_lfc": 0.461,
+      "tcga_hr": 1.022,
+      "tcga_cox_p": 0.75706,
+      "gtex_lung_tpm": 7.78
+    },
+    {
+      "gene": "USP31",
+      "top_cerna_axis": "OIP5-AS1 / hsa-miR-20a-5p / USP31",
+      "H_pareto": 0.4112,
+      "topo_cerna": 0.611,
+      "lnc_partners": 25,
+      "tcga_lfc": 1.231,
+      "tcga_hr": 1.049,
+      "tcga_cox_p": 0.49745,
+      "gtex_lung_tpm": 8.69
+    },
+    {
+      "gene": "CEP135",
+      "top_cerna_axis": "TPT1-AS1 / hsa-let-7g-5p / CEP135",
+      "H_pareto": 0.4045,
+      "topo_cerna": 2.548,
+      "lnc_partners": 24,
+      "tcga_lfc": 0.37,
+      "tcga_hr": 1.033,
+      "tcga_cox_p": 0.64873,
+      "gtex_lung_tpm": 4.76
+    },
+    {
+      "gene": "NAA25",
+      "top_cerna_axis": "ASB16-AS1 / hsa-miR-222-3p / NAA25",
+      "H_pareto": 0.3942,
+      "topo_cerna": 3.219,
+      "lnc_partners": 70,
+      "tcga_lfc": 0.899,
+      "tcga_hr": 1.013,
+      "tcga_cox_p": 0.86007,
+      "gtex_lung_tpm": 13.61
+    },
+    {
+      "gene": "WEE1",
+      "top_cerna_axis": "AC004943.2 / hsa-miR-15a-5p / WEE1",
+      "H_pareto": 0.3898,
+      "topo_cerna": 1.423,
+      "lnc_partners": 47,
+      "tcga_lfc": 0.568,
+      "tcga_hr": 1.064,
+      "tcga_cox_p": 0.37815,
+      "gtex_lung_tpm": 11.01
+    },
+    {
+      "gene": "E2F3",
+      "top_cerna_axis": "MRPL20-AS1 / hsa-miR-15a-5p / E2F3",
+      "H_pareto": 0.3662,
+      "topo_cerna": 1.843,
+      "lnc_partners": 46,
+      "tcga_lfc": 1.157,
+      "tcga_hr": 1.017,
+      "tcga_cox_p": 0.80181,
+      "gtex_lung_tpm": 9.45
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "claim_id": "Cohort_TCGA_LUAD",
+    "claim": "TCGA-LUAD paired tumors=510, valid OS>0=497 (180 events)",
+    "script": "scripts/main_study/01_fetch_tcga_full_cohorts.py",
+    "artifact": "data/tcga_luad_survival_complete.csv",
+    "location": "Table 1 & Section 2.1"
+  },
+  {
+    "claim_id": "Cohort_TCGA_LUSC",
+    "claim": "TCGA-LUSC paired tumors=485; OS counts in data/tcga_lusc_survival_complete.csv (os_days>0 filter applied consistently to both subtypes)",
+    "script": "scripts/main_study/01_fetch_tcga_full_cohorts.py",
+    "artifact": "data/tcga_lusc_survival_complete.csv",
+    "location": "Table 1 & Section 2.1"
+  },
+  {
+    "claim_id": "H1_PathB_Production_Learner",
+    "claim": "Path B production learner XGBoost, 5-fold edge-disjoint CV AUROC=0.8123, AUPR=0.8646 (6247 nodes / 22242 positive edges). Selected on the same folds it is scored on, so this is a model-selection estimate, not held out.",
+    "script": "scripts/main_study/03_stage2_3_cerna_h1.py; scripts/main_study/08_run_expansions.py",
+    "artifact": "results/stage2_3_h1_results.json; results/expansion_pathb_hyperedge.json",
+    "location": "Section 3.1 & Table 2"
+  },
+  {
+    "claim_id": "H1_PathB_Pairwise_Benchmark",
+    "claim": "Pairwise link prediction, best of five: XGBoost AUROC=0.8123+/-0.0105; best AUPR LogisticRegression=0.8653; LightGBM last at AUROC=0.7458",
+    "script": "scripts/main_study/08_run_expansions.py",
+    "artifact": "results/expansion_pathb_hyperedge.json",
+    "location": "Table 2, pairwise columns (these are the columns that feed S_B)"
+  },
+  {
+    "claim_id": "H1_PathB_3Way_Hyperedge",
+    "claim": "Strict edge-disjoint 3-way (l,m,g) hyperedge 5-fold CV, best of five: LightGBM AUROC=0.9557, AUPR=0.9592 (3000 Path-A+stoichiometry positives vs 3000 miRNA-matched negatives, all test legs removed)",
+    "script": "scripts/main_study/08_run_expansions.py",
+    "artifact": "results/expansion_pathb_hyperedge.json",
+    "location": "Table 2; standalone benchmark, does NOT feed S_B"
+  },
+  {
+    "claim_id": "H1_LUAD_External_Rep",
+    "claim": "LUAD GSE31210 top-250: Proposed ext rep=45.2% (Path A 18.4%, Path B 10.4%, Naive 66.0%); in-cohort mechanistic compliance=76.4% (Naive 26.0%)",
+    "script": "scripts/main_study/03_stage2_3_cerna_h1.py",
+    "artifact": "results/stage2_3_h1_results.json",
+    "location": "Table 3 & Fig. 1. Compliance is partly circular for the Proposed method: 3 of its 4 conditions also raise C_fused."
+  },
+  {
+    "claim_id": "H1_LUSC_External_Rep",
+    "claim": "LUSC GSE30219 top-250: Proposed ext rep=16.4% (Path A 1.2%, Path B 1.2%, Naive 44.4%); in-cohort mechanistic compliance=84.4%",
+    "script": "scripts/main_study/03_stage2_3_cerna_h1.py",
+    "artifact": "results/stage2_3_h1_results.json",
+    "location": "Table 3 & Fig. 1"
+  },
+  {
+    "claim_id": "H2_LUAD_Pareto_Survival",
+    "claim": "LUAD Proposed Pareto TCGA-CV C=0.6270, Ext-GEO mean C=0.7079, GTEx median=3.74 TPM, GSE19188 LFC=+1.001",
+    "script": "scripts/main_study/04_stage4_5_pareto_hubs_h2.py",
+    "artifact": "results/stage4_5_h2_results.json",
+    "location": "Table 4 & Fig. 2. H2 supported in LUAD."
+  },
+  {
+    "claim_id": "H2_LUSC_Pareto_NOT_Supported",
+    "claim": "LUSC Proposed Pareto TCGA-CV C=0.4129 (below chance), Ext-GEO mean C=0.5148, which is BELOW survival-only (0.5447) and topology-only (0.5454). Safety objective met: GTEx median=4.76 TPM vs 17.41 survival-only.",
+    "script": "scripts/main_study/04_stage4_5_pareto_hubs_h2.py",
+    "artifact": "results/stage4_5_h2_results.json",
+    "location": "Table 4. H2 NOT supported in LUSC; stated as such in Abstract, Results, Key Points and Conclusion."
+  },
+  {
+    "claim_id": "H2_KM_Stratification",
+    "claim": "LUAD KM, inside-fold TCGA-OOF HR=1.83 (p=3.56e-05); GSE31210 HR=3.37 (p=0.0004); GSE30219-LUAD n=83 HR=2.38 (p=4.22e-03)",
+    "script": "scripts/main_study/08_run_expansions.py",
+    "artifact": "results/expansion_km_sensitivity.json",
+    "location": "Fig. 5A-C"
+  },
+  {
+    "claim_id": "H2_Pareto_Weight_Sensitivity",
+    "claim": "LUAD, 6 weight configs: Ext-mean C=0.6973-0.7245, Jaccard vs default=0.50-0.77, Clinical-Safety GTEx=1.91 TPM at C=0.7242. LUSC, same 6 configs: Ext-mean C=0.4588-0.5416, so no weighting rescues LUSC survival concordance.",
+    "script": "scripts/main_study/08_run_expansions.py",
+    "artifact": "results/expansion_km_sensitivity.json",
+    "location": "Section 3.2"
+  },
+  {
+    "claim_id": "H2_DepMap_OpenTargets",
+    "claim": "136 lung lines: CCNE1 (Chronos -0.18, 8.8% dependent, OT 0.30); CHEK1 (Chronos -1.73, 100.0% dependent, OT 0.14, pan-essential); KIF23 (Chronos -1.99, 100.0% dependent, OT 0.10, pan-essential); SALL4 (Chronos -0.08, 0.0% dependent, OT 0.31); TFAP2A (Chronos +0.04, 2.2% dependent, OT 0.12); USP31 (Chronos +0.05, 0.0% dependent, OT 0.00); WNK3 (Chronos -0.03, 0.0% dependent, OT 0.05)",
+    "script": "scripts/main_study/10_depmap_opentargets_validation.py (live DepMap + Open Targets GraphQL)",
+    "artifact": "results/depmap_opentargets_hub_validation.json; results/depmap_opentargets_new_hubs.json",
+    "location": "Table 5 & Fig. 5D"
+  },
+  {
+    "claim_id": "H3a_siRNA_Leakage",
+    "claim": "Taka random 5-fold ensemble PCC=0.7676 vs 15-mer locus-grouped PCC=0.7173 (delta=-0.0503); size-matched 3-fold random control PCC=0.7488 (AUROC=0.8664), which separates fold-count from locus grouping; Hu_2431->MixSet PCC=0.5720; Hu_2431->Taka PCC=0.6416",
+    "script": "scripts/main_study/05_stage6_7_sirna_h3.py; scripts/main_study/08_run_expansions.py",
+    "artifact": "results/stage6_7_h3_results.json; results/expansion_stage7_utrome_tm.json",
+    "location": "Table 6 & Fig. 3"
+  },
+  {
+    "claim_id": "H3b_40bg_OffTarget",
+    "claim": "40 GTEx lung pseudo-3'-UTR background, beta=0.35: LUAD -58.3% 7mer (-78.9% Roff, -1.66 pp efficacy), LUSC -40.0% 7mer (-62.0% Roff, -0.69 pp)",
+    "script": "scripts/main_study/05_stage6_7_sirna_h3.py",
+    "artifact": "results/stage6_7_h3_results.json",
+    "location": "Fig. 4"
+  },
+  {
+    "claim_id": "H3b_200bg_Frontier_Tm",
+    "claim": "200 GTEx lung transcripts (447,092 nt), 7,112 unique candidates. beta=0.35 vs 0.00: 7mer hits 28.8->8.54 (70.3% reduction), Roff 436.48->145.96, efficacy 0.8008->0.7569; 91.4% of top-5 and 7/7 top-1 Tm-filtered leads < 21.5C (siDirect 2.0)",
+    "script": "scripts/main_study/08_run_expansions.py",
+    "artifact": "results/expansion_stage7_utrome_tm.json",
+    "location": "Section 3.3, Table 7 & Fig. 6. Table 7 reports this single 200-background lead set only."
+  }
+]

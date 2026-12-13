@@ -1,0 +1,77 @@
+{
+  "paired_tcga_luad": 510,
+  "paired_tcga_lusc": 485,
+  "path_a_lm_edges": 1591,
+  "path_a_mg_edges": 5257,
+  "path_b_5fold_auroc": 0.7521,
+  "path_b_5fold_aupr": 0.8045,
+  "candidate_triplets_total": 145358,
+  "luad_sig_triplets": 57144,
+  "lusc_sig_triplets": 59498,
+  "h1_ablation": [
+    {
+      "subtype": "LUAD",
+      "method": "Path A Only (DB Intersection)",
+      "top_k": 250,
+      "ext_replication_pct": 18.8,
+      "ext_mean_rho": 0.0154,
+      "stoich_plausible_pct": 10.8
+    },
+    {
+      "subtype": "LUAD",
+      "method": "Path B Only (Graph Link Pred.)",
+      "top_k": 250,
+      "ext_replication_pct": 16.4,
+      "ext_mean_rho": 0.0207,
+      "stoich_plausible_pct": 5.2
+    },
+    {
+      "subtype": "LUAD",
+      "method": "Naive Correlation-Only ceRNA",
+      "top_k": 250,
+      "ext_replication_pct": 65.6,
+      "ext_mean_rho": 0.2531,
+      "stoich_plausible_pct": 29.2
+    },
+    {
+      "subtype": "LUAD",
+      "method": "Proposed Dual-Path Stoich. Fusion",
+      "top_k": 250,
+      "ext_replication_pct": 38.0,
+      "ext_mean_rho": 0.0973,
+      "stoich_plausible_pct": 82.4
+    },
+    {
+      "subtype": "LUSC",
+      "method": "Path A Only (DB Intersection)",
+      "top_k": 250,
+      "ext_replication_pct": 0.8,
+      "ext_mean_rho": 0.0176,
+      "stoich_plausible_pct": 16.8
+    },
+    {
+      "subtype": "LUSC",
+      "method": "Path B Only (Graph Link Pred.)",
+      "top_k": 250,
+      "ext_replication_pct": 0.4,
+      "ext_mean_rho": -0.0058,
+      "stoich_plausible_pct": 5.6
+    },
+    {
+      "subtype": "LUSC",
+      "method": "Naive Correlation-Only ceRNA",
+      "top_k": 250,
+      "ext_replication_pct": 28.0,
+      "ext_mean_rho": 0.1939,
+      "stoich_plausible_pct": 26.8
+    },
+    {
+      "subtype": "LUSC",
+      "method": "Proposed Dual-Path Stoich. Fusion",
+      "top_k": 250,
+      "ext_replication_pct": 5.2,
+      "ext_mean_rho": 0.094,
+      "stoich_plausible_pct": 53.2
+    }
+  ]
+}

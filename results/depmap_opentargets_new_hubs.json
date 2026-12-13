@@ -1,0 +1,32 @@
+{
+ "USP31": {
+  "ensembl_id": "ENSG00000103404",
+  "is_pan_essential": false,
+  "n_lung_cell_lines": 136,
+  "depmap_lung_median_chronos": 0.0491,
+  "depmap_lung_mean_chronos": 0.0466,
+  "depmap_pct_dependent_lt_neg05": 0.0,
+  "opentargets_lung_score": 0.0,
+  "opentargets_top_lung_disease": ""
+ },
+ "ZBTB39": {
+  "ensembl_id": "ENSG00000166860",
+  "is_pan_essential": false,
+  "n_lung_cell_lines": 136,
+  "depmap_lung_median_chronos": -0.2422,
+  "depmap_lung_mean_chronos": -0.2561,
+  "depmap_pct_dependent_lt_neg05": 8.1,
+  "opentargets_lung_score": 0.0,
+  "opentargets_top_lung_disease": ""
+ },
+ "WNK3": {
+  "ensembl_id": "ENSG00000196632",
+  "is_pan_essential": false,
+  "n_lung_cell_lines": 136,
+  "depmap_lung_median_chronos": -0.025,
+  "depmap_lung_mean_chronos": -0.0229,
+  "depmap_pct_dependent_lt_neg05": 0.0,
+  "opentargets_lung_score": 0.0493,
+  "opentargets_top_lung_disease": "non-small cell lung carcinoma"
+ }
+}
